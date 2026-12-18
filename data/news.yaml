@@ -6,6 +6,9 @@
 #
 # Paper dates are the conferences' author-notification dates.
 
+- date: 2026-12-18
+  text: "*[ConSDL](https://arxiv.org/abs/2610.23801)* accepted at **ICLR 2027**."
+
 - date: 2026-11-23
   text: "Invited online talks at **Seoul National University of Science and Technology** (Oct) and the **Department of Physics, Hanyang University** (Nov) — *Looking inside of AI*, an introduction to interpretability."
 

@@ -13,8 +13,8 @@ draft: false
 image:
   placement: 3
 
-publication: "arXiv preprint"
-publication_types: ["preprint"]
+publication: "ICLR 2027"
+publication_types: ["conference"]
 
 links:
   - type: pdf
